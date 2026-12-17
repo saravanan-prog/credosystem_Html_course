@@ -1,7 +1,6 @@
-# 🎯Multimedia tags 
+## Multimedia tags 
 
-
--    👉 Multimedia tags are mainly:
+Multimedia tags are mainly:
 ```
         <audio>  - Used to embed sound files (music, podcasts, etc.).
         <video>  - Used to embed video files.
@@ -13,9 +12,9 @@
 
 #### 🎵 Audio
 
--    👉 Used to embed sound files (music, podcasts, etc.).
+ Used to embed sound files (music, podcasts, etc.).
 
--    Important Attributes:
+Important Attributes:
 
         🔹controls    – Shows play/pause buttons
         🔹autoplay    – Starts automatically
@@ -30,9 +29,9 @@
         </audio>
 ```
 
-#### 🎬 Video
+#### 🎬 `<Video>`
 
--   👉 Used to embed video files.
+ Used to embed video files.
 
 -        Important Attributes:
 
@@ -43,48 +42,20 @@
             🔹muted
             🔹poster – Image shown before video plays
 
-        
-####    👉 🎬 `<source>`
-    
--    🔹 Defines media file sources (video/audio files).
--    🔹 source code
-
-        ```  
-          <video width="400" controls>
-                <source src="movie.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        ```
-
-    
-####    👉 📝` <track>` Tag
-    
--   Adds text tracks like:
-        
-                🔹Subtitles
-                🔹Captions
-                🔹Descriptions
-                🔹Chapters
-
--  source code
-
-    ``` 
-        <video width="500" controls>
-            <source src="movie.mp4" type="video/mp4">
-                <track 
-                        src="subtitles.vtt" 
-                        kind="subtitles" 
-                        srclang="en" 
-                        label="English"
-                        default
-                >
+```  
+        <video width="400" controls>
+           <source src="movie.mp4" type="video/mp4">
+            Your browser does not support the video tag.
         </video>
-    ```
+ ```
+
+    
 
 
-### 🌐 Embedding External Media
 
--    👉 `<iframe>` - Used to embed external content (YouTube videos, maps, etc.).
+###  Embedding External Media
+
+ `<iframe>` - Used to embed external content (YouTube videos, maps, etc.).
 
 ``` 
 <iframe src="https://www.youtube.com/embed/videoID" width="400" height="300"></iframe>
