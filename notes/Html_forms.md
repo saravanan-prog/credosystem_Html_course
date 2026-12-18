@@ -26,6 +26,7 @@
     -    ☑️ Checkbox     - <input type="checkbox" name="subscribe" />
     -    🔘 Radio Button - <input type="radio" name="gender" value="male" /> 
     -    📤 File Upload  - <input type="file" name="file" />
+    -     contact Number  - <input type="tel" name="telephone" />
     -     submit          - <input type="submit"  />
     -     button          - <input type="button" value="cancel" />
     
