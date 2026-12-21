@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Events</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    
+    <button onclick = "alert('welcome to html world')">click me</button>
+
+    <select onchange ="alert(event.target.value)">
+        <option value="apple">Apple</option>
+        <option value="orange">Orange</option>
+    </select>
+
+    <input type="text" onchange="console.log(event.target.value)">
+
+</body>
+</html>

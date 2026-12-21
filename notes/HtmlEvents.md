@@ -14,9 +14,9 @@
 <button onclick="showMessage()">Click</button>
 
 <script>
-function showMessage() {
-  alert("Hello Saravanan!");
-}
+  function showMessage() {
+    alert("Hello Saravanan!");
+  }
 </script>
 ```
 
